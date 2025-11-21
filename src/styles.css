@@ -1,0 +1,163 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #121;
+  color: #f1f1f1;
+  margin: 0;
+  padding: 0;
+}
+ 
+.app-container {
+  text-align: center;
+  padding: 20px;
+}
+ 
+.app-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #fff;
+}
+ 
+.nav-bar {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+ 
+.nav-btn {
+  background-color: #444;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+ 
+.nav-btn:hover:not(:disabled) {
+  background-color: #666;
+}
+ 
+.nav-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+ 
+.quiz-container {
+  background-color: #1b1b1b;
+  padding: 25px;
+  border-radius: 10px;
+  width: 500px;
+  margin: 0 auto;
+  text-align: left;
+}
+ 
+.section-title {
+  text-align: center;
+  color: #ffd700;
+  margin-bottom: 15px;
+}
+ 
+.input-field {
+  width: 100%;
+  padding: 8px;
+  margin-top: 6px;
+  border-radius: 5px;
+  border: 1px solid #555;
+  background-color: #2a2a2a;
+  color: white;
+}
+ 
+.option-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 6px;
+}
+ 
+.option-input {
+  flex: 1;
+}
+ 
+.error-text {
+  color: #ff6b6b;
+  font-size: 0.9rem;
+  margin-top: 8px;
+}
+ 
+.button-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+ 
+.btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+}
+ 
+.btn-blue {
+  background-color: #3498db;
+}
+ 
+.btn-green {
+  background-color: #2ecc71;
+}
+ 
+.status-text {
+  margin-top: 10px;
+  color: #bbb;
+}
+ 
+.question-text {
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+ 
+.options-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+ 
+.option-btn {
+  padding: 10px;
+  background-color: #333;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+  color: #fff;
+}
+ 
+.option-btn:hover {
+  background-color: #555;
+}
+ 
+.option-btn.selected {
+  background-color: #007bff;
+}
+ 
+.nav-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+}
+ 
+.summary {
+  margin-top: 20px;
+  border-top: 1px solid #333;
+  padding-top: 10px;
+}
+ 
+.summary-item {
+  margin-bottom: 10px;
+  background-color: #222;
+  padding: 10px;
+  border-radius: 5px;
+}
